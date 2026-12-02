@@ -11,7 +11,28 @@ Arterial blood pressure waveforms provide an opportunity to estimate cardiac out
 
 ## Project Objectives
 - Process arterial blood pressure waveforms to identify individual cardiac cycles and extract relevant physiological features
-- 
+- Estimate continuous cardiac output using multiple ABP-based algorithms
+- Implement the Liljestrand cardiac output estimation algorithm and compare its performance with other established methods
+- Develop an independent implementation of Parlikar et al. (2007) model-based cardiac output estimator
+- Estimate total peripheral resistance using computational cardiovascular models
+- Evaluate algorithm performance against thermodilution cardiac output measurements
+- Investigate difference in algorithm performance across multiple patients
 
 ## Methods
 ### Data Processing
+Physiological data from 282 MIMIC II patients were provided for analysis. The dataset includes:
+- Arterial blood pressure waveforms sampled at 125 Hz
+- Physiological measurements recorded approximately once per minute
+- Thermodilution cardiac output measurements used for calibration and performance evaluation
+
+ABP signals and processed to identify individual pulses and extract waveform characteristics, including:
+- Pulse pressure (PP)
+- Mean arterial pressure (MAP)
+- Heart Rate (HR)
+- Beat onset times and other waveform features
+
+### Cardiac Output Estimation
+Multiple algorithms are evaluated form estimating cardiac output from arterial blood pressure waveforms.
+
+The project focuses on:
+- 
