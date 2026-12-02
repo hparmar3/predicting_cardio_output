@@ -35,4 +35,17 @@ ABP signals and processed to identify individual pulses and extract waveform cha
 Multiple algorithms are evaluated form estimating cardiac output from arterial blood pressure waveforms.
 
 The project focuses on:
-- 
+- Liljestrand algorithm
+- Other ABP-based cardiac output estimation algorithms described by Sun et al. (2009)
+- A model-based estimator implemented from Parlikar et al. (2007)
+Thermodilution measurements are used for calibration to enable comparison between estimated and measured cardiac output.
+
+### Cardiovascular Modeling
+
+## Performance Evaluation
+
+## Technologies & Tools
+
+## References
+
+## Project Information
