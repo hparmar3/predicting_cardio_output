@@ -10,6 +10,8 @@ Cardiac output is a key measure of cardiovascular function, representing the vol
 Arterial blood pressure waveforms provide an opportunity to estimate cardiac output through computational models of the cardiovascular system. This project explores these methods using the Windkessel model, which represents the arterial circulation through its resistance and compliance properties.
 
 ## Project Objectives
+- Process arterial blood pressure waveforms to identify individual cardiac cycles and extract relevant physiological features
+- 
 
 ## Methods
 ### Data Processing
