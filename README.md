@@ -41,11 +41,21 @@ The project focuses on:
 Thermodilution measurements are used for calibration to enable comparison between estimated and measured cardiac output.
 
 ### Cardiovascular Modeling
+The Windkessel model is used to represent the relationship between arterial pressure, vascular resistance, vascular compliance, and blood flow.
+
+The model provides a theoretical foundation for estimating cardiac output and total peripheral resistance from arterial pressure measurements.
 
 ## Performance Evaluation
+Algorithm performance is evaluated by comparing estimated cardiac output against thermodilution measurements.
 
-## Technologies & Tools
+The analysis includes:
+- Continuous cardiac output estimation
+- Comparison of multiple estimation algorithms
+- Evaluation across different patients
+- Assessment of total peripheral resistance over time
+- Investigation of calibration methods and estimation accuracy
 
 ## References
+1. Sun, J. X., et al. (2009). <i> The cardiac output from blood pressure algorithms trial</I>. Critical Care Medicine, 37 (1), 72.
 
 ## Project Information
