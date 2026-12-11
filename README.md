@@ -57,5 +57,11 @@ The analysis includes:
 
 ## References
 1. Sun, J. X., et al. (2009). <i> The cardiac output from blood pressure algorithms trial</I>. Critical Care Medicine, 37 (1), 72.
+2. Sun, J. X., et al. (2005). <i> Estimating cardiac output from arterial blood pressure waveforms: A critical evaluation using MIMIC II database.</I> Computers in Cardiology, 32, 295.
+3. Parlikar, T. A., et al. (2007). <i> Model-based estimation of cardiac output and total peripheral resistance</i>. Computers in Cardiology, 34, 379.
 
 ## Project Information
+<b> Course: </b> BME 580.433-633 - Introduction to Computational Medicine: The Physiome
+<b> Semester: </b> Fall 2026
+
+The project was developed as part of a team-based computational medicine assignment focused on cardiovascular modeling, physiological data analysis, and noninvasive cardiac output estimation.
